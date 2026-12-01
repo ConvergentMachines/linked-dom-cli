@@ -4,6 +4,9 @@
 
 <span class="badge-npmversion"><a href="https://npmjs.org/package/@webqit/oohtml-cli" title="View this project on NPM"><img src="https://img.shields.io/npm/v/@webqit/oohtml-cli.svg" alt="NPM version" /></a></span><span class="badge-npmdownloads"><a href="https://npmjs.org/package/@webqit/oohtml-cli" title="View this project on NPM"><img src="https://img.shields.io/npm/dm/@webqit/oohtml-cli.svg" alt="NPM downloads" /></a></span>
 
+> [!IMPORTANT]
+> 🚀 **OOHTML CLI is transitioning from "@webqit/oohtml-cli" to "@convergentmachines/linked-dom-cli".**
+
 <!-- /BADGES -->
 
 OOHTML Command Line is a small utility that automates certain aspects of your hand-authored OOHTML-based documents. You are able to go about coding in absolute free-form with a view to having everything automatically come to shape in one command.
